@@ -1,4 +1,4 @@
 # Verifiers
-Provides Models, Managers, Interfaces and REST Services to Manage Verifiers for the LagoVista Devices, IoT and Home Automation Frameworks.  Verifiers can be thought of a set of tests that can be ran against configurations to prove correctness.
+Provides models, managers, interfaces, and REST services for managing verifiers in the LagoVista device, IoT, and home automation frameworks. Verifiers define tests that can be run against configurations to validate correctness.
 
-These can be used as part of your devops solution
+These configuration checks can be used as part of your DevOps workflow.
